@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#1B1B1B</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="light_purple">#E6E8F6</color>
+    <color name="lighty_purple">#969FE4</color>
+    <color name="light_gray">#d3d3d3</color>
+
+    <!-- Recommended Government Color Palette -->
+    <color name="gov_primary_blue">#005EA2</color>
+    <color name="gov_accent_blue">#0071BC</color>
+    <color name="gov_background_gray">#F5F5F5</color>
+    <color name="gov_text_dark">#1B1B1B</color>
+    <color name="gov_divider_gray">#E0E0E0</color>
+    <color name="gov_text_medium">#757575</color>
+    <color name="gov_status_red">#D83933</color>
+    <color name="gov_status_green">#2E8540</color>
+
+    <color name="bottom_nav_icon_active">#0D47A1</color>
+    <color name="bottom_nav_icon_inactive">#757575</color>
+    <color name="bottom_nav_background">#FFFFFFFF</color>
+    <color name="top_toolbar_background">#757575</color>
+
+    <color name="light_blue_background">#0D47A1</color>
+
+    <color name="force_white" tools:override="true">#FFFFFF</color>
+
+    <color name="gov_status_text_pending">#FF9800</color> <!-- Orange -->
+    <color name="gov_status_text_green">#4CAF50</color>   <!-- Green -->
+    <color name="gov_status_text_red">#F44336</color>     <!-- Red -->
+    <color name="gov_status_text_blue">#2196F3</color>    <!-- Blue -->
+
+
+    <color name="lightly_gray">#CCCCCC</color>
+</resources>

@@ -1,0 +1,64 @@
+<!-- res/values/themes.xml -->
+<resources>
+    <style name="Theme.KaBarangay" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Make rounded, filled fields the default app-wide -->
+        <item name="textInputStyle">@style/Widget.KaBarangay.TextInputLayout.Outlined</item>
+        <item name="editTextStyle">@style/Widget.KaBarangay.TextInputEditText</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <!-- toolbar color -->
+
+        <item name="colorPrimary">@color/gov_primary_blue</item>
+        <item name="colorPrimaryVariant">@color/gov_accent_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/gov_accent_blue</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item> <!-- Can keep or update -->
+        <item name="colorOnSecondary">@color/white</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <!-- Customize your theme here. -->
+        <item name="android:textColor">@color/gov_text_dark</item>
+
+
+        <!-- Toolbar color (TOP BAR) -->
+        <item name="colorSurface">@color/white</item>
+
+        <!-- Surface colors (for cards, toolbars, backgrounds) -->
+        <item name="colorSurfaceContainer">@color/white</item>
+
+
+        <!-- Text and Icon colors on top of surfaces -->
+        <item name="colorOnSurface">@color/gov_text_dark</item>
+        <item name="colorOnSurfaceVariant">@color/gov_text_medium</item>
+
+        <item name="elevationOverlayEnabled">false</item>
+
+
+    </style>
+
+
+    <style name="Widget.App.BottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <item name="materialThemeOverlay">@style/ThemeOverlay.App.BottomNavigationView</item>
+    </style>
+
+    <style name="ThemeOverlay.App.BottomNavigationView" parent="ThemeOverlay.Material3.BottomNavigationView">
+        <!-- This line is the key. It sets the tint color to transparent -->
+        <item name="colorSurface">@android:color/transparent</item>
+    </style>
+
+    <style name="Base.Theme.KaBarangay" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="shapeAppearanceCornerSmall">@style/ShapeAppearance.KaBarangay.Corner.Small</item>
+    </style>
+
+    <style name="Theme.KaBarangay.Dialog.Transparent" parent="Theme.AppCompat.Dialog">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+
+
+
+</resources>

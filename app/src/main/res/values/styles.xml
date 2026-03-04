@@ -1,0 +1,86 @@
+<resources>
+
+    <!-- ================== SHAPES ================== -->
+
+    <!-- SINGLE, CLEARLY NAMED STYLE for your standard rounded corners -->
+    <style name="ShapeAppearance.KaBarangay.Rounded" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <!-- NEW STYLE for the semi-circle header effect -->
+    <style name="ShapeAppearance.KaBarangay.SemiCircle" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">75dp</item>
+        <item name="cornerSizeTopRight">75dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <!-- Shape Appearance for slightly rounded corners -->
+    <style name="ShapeAppearance.KaBarangay.Corner.Small" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item> <!-- Adjust this value for the desired roundness -->
+    </style>
+
+    <!-- ================== WIDGETS ================== -->
+
+    <!-- Your other styles below, now referencing the single clean style -->
+    <style name="Widget.KaBarangay.TextInputLayout.Filled"
+        parent="Widget.MaterialComponents.TextInputLayout.FilledBox">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.KaBarangay.Rounded</item>
+        <item name="boxBackgroundColor">@android:color/white</item>
+    </style>
+
+    <style name="Widget.KaBarangay.TextInputLayout.Outlined"
+        parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.KaBarangay.Rounded</item>
+    </style>
+
+    <style name="Widget.KaBarangay.TextInputEditText"
+        parent="Widget.MaterialComponents.TextInputEditText.FilledBox">
+        <item name="android:padding">12dp</item>
+        <item name="android:textSize">24sp</item>
+    </style>
+
+
+    <!-- Barangay Officials Custom text field -->
+
+    <style name="CustomTextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <!-- Background and border -->
+        <item name="boxBackgroundColor">@android:color/white</item>
+        <item name="boxStrokeColor">@color/gov_text_medium</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="boxCornerRadiusTopStart">8dp</item>
+        <item name="boxCornerRadiusTopEnd">8dp</item>
+        <item name="boxCornerRadiusBottomStart">8dp</item>
+        <item name="boxCornerRadiusBottomEnd">8dp</item>
+
+        <!-- Hint label & text -->
+        <item name="hintTextAppearance">@style/CustomHintText</item>
+        <item name="android:textColorHint">@color/gov_text_medium</item>
+        <item name="android:textColor">@color/black</item>
+
+        <!-- Padding / spacing -->
+        <item name="android:layout_marginBottom">10dp</item>
+    </style>
+
+    <style name="CustomHintText" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/gov_text_medium</item>
+    </style>
+
+    <style name="CustomTextInputEditText" parent="Widget.MaterialComponents.TextInputEditText.OutlinedBox">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/black</item>
+        <!--        <item name="android:paddingVertical">10dp</item>-->
+    </style>
+
+    <style name="CircularImage">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+
+</resources>

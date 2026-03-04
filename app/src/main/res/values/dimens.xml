@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The physical lift of the button -->
+    <dimen name="button_elevation">6dp</dimen>
+
+    <!-- The size/spread of the shadow. Make this larger for a softer shadow. -->
+    <dimen name="button_shadow_size">12dp</dimen>
+</resources>
